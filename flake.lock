@@ -315,11 +315,11 @@
         "nixpkgs": "nixpkgs_5"
       },
       "locked": {
-        "lastModified": 1796415543,
-        "narHash": "sha256-ykd1pv4rZEKlLVpP/SIJ/l+ZTPFtpkYkRmSI8aHdgAQ=",
+        "lastModified": 1796673403,
+        "narHash": "sha256-hXtFhJ+el9nsojfW7U9usQQTA+SWJCU1Yv/HFNvtiUs=",
         "owner": "ZenNotes",
         "repo": "zennotes",
-        "rev": "4f0897e3e7688991050a2f93729f5d55bb14d644",
+        "rev": "4f596d4910cfeb8e6bc52ad0634015fd1a39d843",
         "type": "github"
       },
       "original": {
