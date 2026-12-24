@@ -6,11 +6,11 @@
         "systems": "systems"
       },
       "locked": {
-        "lastModified": 1797627679,
-        "narHash": "sha256-0qjYiq+Pv8doxPmH5+ITSX2uDJVgiQLGg287gXNFBIc=",
+        "lastModified": 1798084898,
+        "narHash": "sha256-Ztv4tcifZcam+a2qGNeJLWXaCfAYe+FKeMT93eXHAXs=",
         "owner": "sadjow",
         "repo": "claude-code-nix",
-        "rev": "ebf398901699f0370c91c51baf6a8e460bd3dc62",
+        "rev": "474379da59b9ff0a2cdeadc64eabdc738071cfd0",
         "type": "github"
       },
       "original": {
@@ -199,11 +199,11 @@
     },
     "nixpkgs_4": {
       "locked": {
-        "lastModified": 1797616968,
-        "narHash": "sha256-pv6XUMHcBT2kuCpkmNAsArwMfWVDijc7woXOC/LqjFI=",
+        "lastModified": 1797892221,
+        "narHash": "sha256-prwHy0C0QfNuCFloU3kYw4FWSNToAoMHHJ2wrAoMJSw=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "048a61b1bf7f1d58f3103da0f7f4b2da8e5c261c",
+        "rev": "d2459b10f99a84d4807eb2be29a0bb2ff2330323",
         "type": "github"
       },
       "original": {
@@ -315,11 +315,11 @@
         "nixpkgs": "nixpkgs_5"
       },
       "locked": {
-        "lastModified": 1797366452,
-        "narHash": "sha256-VMW3QpSlkzkmMP8D0t3NVKrEV+3ggs7Rj08KS2O9S1A=",
+        "lastModified": 1798057597,
+        "narHash": "sha256-U2EfXmMydGIenEeve/uHe8LQOcBvDaUfBR+ZU2dlZhU=",
         "owner": "ZenNotes",
         "repo": "zennotes",
-        "rev": "262b776d8fbc947f95ec0da0ab24bcd78b84e859",
+        "rev": "5f0709d1e0c485fd67f566257b222164991a35ef",
         "type": "github"
       },
       "original": {
